@@ -1,154 +1,103 @@
-<div align="center">
-
-# Hi, I'm Mohammed Abd-Elaleem
-
 <a href="https://mohammed-abdelaleem-portfolio.vercel.app/">
-  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=500&size=22&duration=3500&pause=1200&color=8B5CF6&center=true&vCenter=true&width=520&height=40&lines=Junior+Full-Stack+Developer;ASP.NET+Core+%C2%B7+React.js+%C2%B7+SQL+Server;Clean%2C+maintainable+web+applications" alt="Junior Full-Stack Developer | ASP.NET Core & React.js" />
+  <img src="./assets/hero.svg" width="100%" alt="Mohammed Abd-Elaleem, Junior Full-Stack Developer. ASP.NET Core, React.js and SQL Server." />
 </a>
 
-**Junior Full-Stack Developer · ASP.NET Core & React.js**<br>
-Cairo, Egypt · Computer Science graduate, Zagazig University (2025)
+<p align="center">
+  <a href="https://mohammed-abdelaleem-portfolio.vercel.app/"><img src="./assets/cta-portfolio.svg" height="58" alt="Explore my portfolio" /></a>
+</p>
+
+<p align="center">
+  <a href="https://www.linkedin.com/in/mohammed-abd-el-aleem-b100992a3/">LinkedIn</a>
+  &nbsp;·&nbsp;
+  <a href="https://github.com/mohammedabdelaleem">GitHub</a>
+  &nbsp;·&nbsp;
+  <a href="https://codeforces.com/profile/mohammed2222">Codeforces</a>
+  &nbsp;·&nbsp;
+  <a href="https://www.facebook.com/profile.php?id=100084661462924&locale=ar_AR">Facebook</a>
+</p>
+
+<p align="center">
+  I'm a Junior Full-Stack Developer in Cairo. I build REST APIs and layered web apps with<br>
+  <b>C#, ASP.NET Core and SQL Server</b>, and typed interfaces with <b>React and TypeScript</b>.
+</p>
 
 <br>
 
-<a href="https://mohammed-abdelaleem-portfolio.vercel.app/">
-  <img src="https://img.shields.io/badge/Visit%20My%20Portfolio-8B5CF6?style=for-the-badge&logo=vercel&logoColor=white" alt="Visit My Portfolio" height="36" />
-</a>
-&nbsp;
-<a href="https://www.linkedin.com/in/mohammed-abd-el-aleem-b100992a3/">
-  <img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn" height="36" />
-</a>
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="./assets/divider-stack-dark.svg" />
+  <img src="./assets/divider-stack-light.svg" width="100%" alt="01 / What I build with" />
+</picture>
 
-</div>
-
----
-
-### About me
-
-I build web applications with **C# and ASP.NET Core** on the backend and **React.js with TypeScript** on the frontend, backed by **SQL Server** and **Entity Framework Core**.
-
-- I graduated with a B.Sc. in Computer Science and Information from Zagazig University in 2025, and I have completed my military service.
-- Most of my work is backend-heavy: REST APIs, authentication, data modeling, payments and real-time features.
-- I care about clean, layered code, using Clean Architecture, SOLID, and the Repository and Unit of Work patterns.
-- Right now I'm looking for a Junior Full-Stack (ASP.NET Core & React.js) role where I can keep learning from experienced engineers.
-
----
-
-### Tech stack
-
-| | |
-|:--|:--|
-| **Backend** | ![C#](https://img.shields.io/badge/C%23-512BD4?style=flat-square&logo=dotnet&logoColor=white) ![ASP.NET Core](https://img.shields.io/badge/ASP.NET%20Core-512BD4?style=flat-square&logo=dotnet&logoColor=white) ![Web API](https://img.shields.io/badge/Web%20API%20%2F%20REST-512BD4?style=flat-square&logo=dotnet&logoColor=white) ![MVC](https://img.shields.io/badge/ASP.NET%20Core%20MVC-512BD4?style=flat-square&logo=dotnet&logoColor=white) ![SignalR](https://img.shields.io/badge/SignalR-512BD4?style=flat-square&logo=dotnet&logoColor=white) ![Identity & JWT](https://img.shields.io/badge/Identity%20%26%20JWT-512BD4?style=flat-square&logo=jsonwebtokens&logoColor=white) |
-| **Frontend** | ![React](https://img.shields.io/badge/React.js-20232A?style=flat-square&logo=react&logoColor=61DAFB) ![TypeScript](https://img.shields.io/badge/TypeScript-3178C6?style=flat-square&logo=typescript&logoColor=white) ![JavaScript](https://img.shields.io/badge/JavaScript-F7DF1E?style=flat-square&logo=javascript&logoColor=black) ![Material UI](https://img.shields.io/badge/Material%20UI-007FFF?style=flat-square&logo=mui&logoColor=white) ![Bootstrap](https://img.shields.io/badge/Bootstrap-7952B3?style=flat-square&logo=bootstrap&logoColor=white) ![HTML5](https://img.shields.io/badge/HTML5-E34F26?style=flat-square&logo=html5&logoColor=white) ![CSS3](https://img.shields.io/badge/CSS3-1572B6?style=flat-square&logo=css&logoColor=white) |
-| **Data** | ![SQL Server](https://img.shields.io/badge/SQL%20Server-CC2927?style=flat-square) ![EF Core](https://img.shields.io/badge/EF%20Core-512BD4?style=flat-square&logo=dotnet&logoColor=white) ![LINQ](https://img.shields.io/badge/LINQ-512BD4?style=flat-square&logo=dotnet&logoColor=white) |
-| **Architecture** | `Clean Architecture` `SOLID` `Repository` `Unit of Work` `Result Pattern` `Dependency Injection` |
-| **Libraries & services** | `FluentValidation` `Mapster` `Hangfire` `Serilog` `Stripe` `OpenAPI / Scalar` |
-| **Tools** | ![Git](https://img.shields.io/badge/Git-F05032?style=flat-square&logo=git&logoColor=white) ![GitHub](https://img.shields.io/badge/GitHub-181717?style=flat-square&logo=github&logoColor=white) ![Visual Studio](https://img.shields.io/badge/Visual%20Studio-5C2D91?style=flat-square) ![VS Code](https://img.shields.io/badge/VS%20Code-007ACC?style=flat-square) |
-
-<sub>Also: C++ and Python for problem solving and coursework. Docker and unit testing with xUnit are things I've studied and practiced on my own.</sub>
-
----
-
-### Featured projects
-
-#### [Portfolio Platform](https://github.com/mohammedabdelaleem/Portofoloio) &nbsp;·&nbsp; [Live site](https://mohammed-abdelaleem-portfolio.vercel.app/)
-
-My personal portfolio is a full-stack platform. The public site and the admin panel are built with React and TypeScript, and an ASP.NET Core API serves the content so I can manage projects without redeploying.
-
-- React + TypeScript + Material UI frontend with dark/light themes and project filtering
-- Separate admin panel for managing site content
-- ASP.NET Core API split into Domain, Application, Infrastructure and API layers, with EF Core, SQL Server and JWT auth
-
-![React](https://img.shields.io/badge/React-20232A?style=flat-square&logo=react&logoColor=61DAFB) ![TypeScript](https://img.shields.io/badge/TypeScript-3178C6?style=flat-square&logo=typescript&logoColor=white) ![Material UI](https://img.shields.io/badge/MUI-007FFF?style=flat-square&logo=mui&logoColor=white) ![ASP.NET Core](https://img.shields.io/badge/ASP.NET%20Core-512BD4?style=flat-square&logo=dotnet&logoColor=white) ![SQL Server](https://img.shields.io/badge/SQL%20Server-CC2927?style=flat-square)
-
-<table>
-<tr>
-<td width="50%" valign="top">
-
-**[SurveyBasket API](https://github.com/mohammedabdelaleem/SurveyBasket)**<br>
-<sub>RESTful polling and survey API</sub>
-
-JWT and refresh-token auth, permission-based authorization, poll and vote management, result endpoints, Hangfire background emails, caching, rate limiting, health checks and API versioning.
-
-`ASP.NET Core Web API` `EF Core` `SQL Server` `Hangfire`
-
-</td>
-<td width="50%" valign="top">
-
-**[Wegoo](https://github.com/mohammedabdelaleem/Wegoo)**<br>
-<sub>Social networking platform</sub>
-
-Posts, 24-hour stories, friendships and follows, live notifications over SignalR, Google/GitHub/Facebook sign-in, and an admin area for report-based moderation.
-
-`ASP.NET Core MVC` `EF Core` `SQL Server` `SignalR`
-
-</td>
-</tr>
-<tr>
-<td width="50%" valign="top">
-
-**[Vollo](https://github.com/mohammedabdelaleem/Vollo-Booking-Management-System)**<br>
-<sub>Villa booking management system</sub>
-
-Night-by-night availability checks, Stripe Checkout with server-side payment verification, the full booking lifecycle, and an admin dashboard with charts.
-
-`ASP.NET Core MVC` `EF Core` `SQL Server` `Stripe`
-
-</td>
-<td width="50%" valign="top">
-
-**[LapShop](https://github.com/mohammedabdelaleem/LapShop.MVC)**<br>
-<sub>E-commerce web application</sub>
-
-Product catalog, cart, Stripe checkout and order tracking for customers, plus an admin back office for products, orders, content and users.
-
-`ASP.NET Core MVC` `EF Core` `SQL Server` `Stripe`
-
-</td>
-</tr>
-</table>
-
-<p align="center"><sub>More projects with screenshots and details on my <a href="https://mohammed-abdelaleem-portfolio.vercel.app/">portfolio</a>.</sub></p>
-
----
-
-### Experience
-
-**Software Developer**: software development assignment during military service
-
-I developed and maintained a Daily Commitments Management System for tracking daily duties and personnel assignments.
-
-- Interactive calendar with monthly and yearly navigation
-- Search by date, date range and personnel
-- Validation and alerts that stop users from leaving with unsaved changes
-- Visual indicators separating days with saved plans from the selected date
-- Audit logging of important activities and data changes
-
-`ASP.NET Core MVC` `EF Core` `SQL Server` `JavaScript`
-
----
-
-### GitHub activity
-
-<p align="center">
-  <img height="165" src="https://github-readme-stats.vercel.app/api?username=mohammedabdelaleem&show_icons=true&hide_border=true&theme=transparent&title_color=8B5CF6&icon_color=8B5CF6&text_color=8B949E&rank_icon=github" alt="GitHub stats for mohammedabdelaleem" />
-  <img height="165" src="https://github-readme-stats.vercel.app/api/top-langs/?username=mohammedabdelaleem&layout=compact&langs_count=6&hide_border=true&theme=transparent&title_color=8B5CF6&text_color=8B949E" alt="Most used languages" />
-</p>
-
----
-
-<div align="center">
-
-### Let's connect
-
-<a href="https://mohammed-abdelaleem-portfolio.vercel.app/"><img src="https://img.shields.io/badge/Portfolio-8B5CF6?style=for-the-badge&logo=vercel&logoColor=white" alt="Portfolio" /></a>
-<a href="https://www.linkedin.com/in/mohammed-abd-el-aleem-b100992a3/"><img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn" /></a>
-<a href="https://github.com/mohammedabdelaleem"><img src="https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white" alt="GitHub" /></a>
-<a href="https://codeforces.com/profile/mohammed2222"><img src="https://img.shields.io/badge/Codeforces-1F8ACB?style=for-the-badge&logo=codeforces&logoColor=white" alt="Codeforces" /></a>
-<a href="https://www.facebook.com/profile.php?id=100084661462924&locale=ar_AR"><img src="https://img.shields.io/badge/Facebook-1877F2?style=for-the-badge&logo=facebook&logoColor=white" alt="Facebook" /></a>
+<img src="./assets/stack.svg" width="100%" alt="Core stack: ASP.NET Core, C#, React.js, TypeScript, SQL Server. Backend: EF Core, LINQ, SignalR, Identity and JWT, FluentValidation, Mapster, Hangfire, Serilog. Frontend: JavaScript, Material UI, Framer Motion, Bootstrap, HTML5 and CSS3, Razor. Architecture: Clean Architecture, SOLID, Repository, Unit of Work, Result pattern, dependency injection. Tooling: Git, GitHub, Visual Studio, VS Code, OpenAPI and Scalar, Stripe." />
 
 <br><br>
 
-<img src="https://komarev.com/ghpvc/?username=mohammedabdelaleem&style=flat-square&color=8B5CF6&label=Profile+views" alt="Profile views" />
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="./assets/divider-work-dark.svg" />
+  <img src="./assets/divider-work-light.svg" width="100%" alt="02 / Selected work" />
+</picture>
 
-</div>
+<p align="center">
+  <a href="https://mohammed-abdelaleem-portfolio.vercel.app/"><img src="./assets/project-portfolio.svg" width="100%" alt="Portfolio Platform: a React, TypeScript and Material UI site and admin panel, powered by a layered ASP.NET Core API with EF Core and SQL Server." /></a>
+  <a href="https://github.com/mohammedabdelaleem/SurveyBasket"><img src="./assets/project-surveybasket.svg" width="49%" alt="SurveyBasket: polling REST API with JWT and refresh tokens, permission-based access, Hangfire background jobs and caching." /></a>
+  <a href="https://github.com/mohammedabdelaleem/Wegoo"><img src="./assets/project-wegoo.svg" width="49%" alt="Wegoo: social network with posts, stories, friendships and live SignalR notifications." /></a>
+  <a href="https://github.com/mohammedabdelaleem/Vollo-Booking-Management-System"><img src="./assets/project-vollo.svg" width="49%" alt="Vollo: villa booking system with night-by-night availability, Stripe Checkout and an admin dashboard." /></a>
+  <a href="https://github.com/mohammedabdelaleem/LapShop.MVC"><img src="./assets/project-lapshop.svg" width="49%" alt="LapShop: e-commerce store with catalog, cart, Stripe checkout and order tracking." /></a>
+</p>
+
+<p align="center">
+  <sub>
+    Source:&nbsp;
+    <a href="https://github.com/mohammedabdelaleem/Portofoloio">Portfolio</a> ·
+    <a href="https://github.com/mohammedabdelaleem/SurveyBasket">SurveyBasket</a> ·
+    <a href="https://github.com/mohammedabdelaleem/Wegoo">Wegoo</a> ·
+    <a href="https://github.com/mohammedabdelaleem/Vollo-Booking-Management-System">Vollo</a> ·
+    <a href="https://github.com/mohammedabdelaleem/LapShop.MVC">LapShop</a>
+  </sub>
+</p>
+
+<br>
+
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="./assets/divider-path-dark.svg" />
+  <img src="./assets/divider-path-light.svg" width="100%" alt="03 / The path so far" />
+</picture>
+
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="./assets/timeline-dark.svg" />
+  <img src="./assets/timeline-light.svg" width="100%" alt="2021 to 2025: B.Sc. Computer Science and Information, Zagazig University. Military service: software developer on a Daily Commitments Management System. Now: open to Junior Full-Stack roles." />
+</picture>
+
+During my military service I built and maintained a **Daily Commitments Management System** for planning daily duties and personnel assignments. It has an interactive monthly and yearly calendar, search by date, date range and personnel, alerts that guard against losing unsaved changes, visual markers for planned days, and audit logging of key changes.
+
+<br>
+
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="./assets/divider-github-dark.svg" />
+  <img src="./assets/divider-github-light.svg" width="100%" alt="04 / On GitHub" />
+</picture>
+
+<p align="center">
+  <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=mohammedabdelaleem&layout=compact&langs_count=6&card_width=420&hide_border=true&border_radius=16&bg_color=0B1224&title_color=22D3EE&text_color=C3CDDC&custom_title=Most%20used%20languages" height="150" alt="Most used languages on GitHub" />
+</p>
+
+<br>
+
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="./assets/closing-dark.svg" />
+  <img src="./assets/closing-light.svg" width="100%" alt="Let's build something solid. Open to Junior Full-Stack roles." />
+</picture>
+
+<p align="center">
+  <a href="https://mohammed-abdelaleem-portfolio.vercel.app/"><img src="./assets/cta-portfolio.svg" height="58" alt="Explore my portfolio" /></a>
+</p>
+
+<p align="center">
+  <a href="https://www.linkedin.com/in/mohammed-abd-el-aleem-b100992a3/">LinkedIn</a>
+  &nbsp;·&nbsp;
+  <a href="https://github.com/mohammedabdelaleem">GitHub</a>
+  &nbsp;·&nbsp;
+  <a href="https://codeforces.com/profile/mohammed2222">Codeforces</a>
+  &nbsp;·&nbsp;
+  <a href="https://www.facebook.com/profile.php?id=100084661462924&locale=ar_AR">Facebook</a>
+</p>
