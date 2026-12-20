@@ -13,7 +13,7 @@
   &nbsp;·&nbsp;
   <a href="https://codeforces.com/profile/mohammed2222">Codeforces</a>
   &nbsp;·&nbsp;
-  <a href="https://www.facebook.com/profile.php?id=100084661462924&locale=ar_AR">Facebook</a>
+  <a href="https://www.facebook.com/profile.php?id=61595976284716">Facebook</a>
 </p>
 
 <p align="center">
@@ -99,5 +99,5 @@ During my military service I built and maintained a **Daily Commitments Manageme
   &nbsp;·&nbsp;
   <a href="https://codeforces.com/profile/mohammed2222">Codeforces</a>
   &nbsp;·&nbsp;
-  <a href="https://www.facebook.com/profile.php?id=100084661462924&locale=ar_AR">Facebook</a>
+  <a href="https://www.facebook.com/profile.php?id=61595976284716">Facebook</a>
 </p>
